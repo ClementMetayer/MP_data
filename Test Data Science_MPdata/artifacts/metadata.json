@@ -1,0 +1,38 @@
+{
+  "model_class": "LogisticRegression",
+  "feature_names": [
+    "GP",
+    "MIN",
+    "PTS",
+    "FGM",
+    "FGA",
+    "FG%",
+    "3P Made",
+    "3PA",
+    "3P%",
+    "FTM",
+    "FTA",
+    "FT%",
+    "OREB",
+    "DREB",
+    "REB",
+    "AST",
+    "STL",
+    "BLK",
+    "TOV"
+  ],
+  "decision_threshold": 0.685,
+  "decision_threshold_theoretical": 0.6666666666666666,
+  "cost_assumptions": {
+    "gain_tp": 1.0,
+    "cost_fp": 2.0
+  },
+  "validation_metrics_out_of_fold": {
+    "roc_auc": 0.7583000574496606,
+    "average_precision": 0.8267780559859966,
+    "precision_at_threshold": 0.8252100840336134,
+    "recall_at_threshold": 0.5908543922984356
+  },
+  "trained_at": "2026-08-14T19:50:27.287251+00:00",
+  "n_training_samples": 1340
+}
